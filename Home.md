@@ -13,7 +13,7 @@ If you want a comfortable and safe flight, please use the boards the original bo
 
 
 ## Things ToDo:
-Correct R12/R13 because the adc cannot measure the batteryvoltage up to 15V. Software must be also adapted.
-Correct R11 because the measuring of the current is wrong
-Change the wiring of the I²C of the UBlox
-change the MTX2 transmitter to a new RF-Module
+* Correct R12/R13 because the adc cannot measure the batteryvoltage up to 15V. Software must be also adapted.
+* Correct R11 because the measuring of the current is wrong
+* Change the wiring of the I²C of the UBlox
+* Change the MTX2 transmitter to a new RF-Module
